@@ -9,6 +9,8 @@
 ![C99](https://img.shields.io/badge/output-C99%20%2F%20C%2B%2B-orange)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
+<img src="https://raw.githubusercontent.com/dev1-2/sb3-to-mcu/main/docs/demo.gif" alt="sb3-to-mcu demo: export, verify and int8 quantization" width="820" />
+
 </div>
 
 ```bash
