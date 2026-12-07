@@ -1,6 +1,6 @@
 """Train a small PPO policy on Pendulum, export it to C and verify the header.
 
-    pip install git+https://github.com/dev1-2/sb3-to-mcu
+    pip install sb3-to-mcu
     python examples/train_and_export.py
 """
 

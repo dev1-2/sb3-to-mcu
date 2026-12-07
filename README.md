@@ -5,6 +5,7 @@
 **Run your Stable-Baselines3 policy on a $4 microcontroller. One command, one header file, zero dependencies.**
 
 [![CI](https://github.com/dev1-2/sb3-to-mcu/actions/workflows/ci.yml/badge.svg)](https://github.com/dev1-2/sb3-to-mcu/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/sb3-to-mcu)](https://pypi.org/project/sb3-to-mcu/)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![C99](https://img.shields.io/badge/output-C99%20%2F%20C%2B%2B-orange)
 ![License](https://img.shields.io/badge/license-MIT-green)
@@ -14,7 +15,7 @@
 </div>
 
 ```bash
-pip install git+https://github.com/dev1-2/sb3-to-mcu
+pip install sb3-to-mcu
 sb3-to-mcu model.zip --vecnormalize vecnormalize.pkl -o policy.h --verify
 ```
 

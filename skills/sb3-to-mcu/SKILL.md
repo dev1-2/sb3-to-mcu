@@ -12,7 +12,7 @@ rescaling (SAC/TD3), and clipping to the action bounds (PPO/A2C).
 
 ## Steps
 
-1. Install if missing: `pip install git+https://github.com/dev1-2/sb3-to-mcu`
+1. Install if missing: `pip install sb3-to-mcu`
 2. Find the model `.zip` and, if training used `VecNormalize`, the stats `.pkl`
    (saved with `env.save(...)`). Ask the user if you cannot find the stats file but the
    training code wraps the env in `VecNormalize`. Exporting without it silently breaks the policy.
