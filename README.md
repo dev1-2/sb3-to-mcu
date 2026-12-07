@@ -5,7 +5,7 @@
 **Run your Stable-Baselines3 policy on a $4 microcontroller. One command, one header file, zero dependencies.**
 
 [![CI](https://github.com/dev1-2/sb3-to-mcu/actions/workflows/ci.yml/badge.svg)](https://github.com/dev1-2/sb3-to-mcu/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![C99](https://img.shields.io/badge/output-C99%20%2F%20C%2B%2B-orange)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
